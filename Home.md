@@ -1,4 +1,4 @@
-Welcome to the rb2 wiki!
+# LINKS
 
 [Play on](https://retrobowl2.ml)
 
